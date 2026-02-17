@@ -1,7 +1,8 @@
 const express = require("express");
-
+const cors = require('cors');
 const app = express();
 app.use(express.json());
+app.use(cors());
 
 const users = [
     { uid: 1, att: '70', name: "Arjun", total_sub: 14, bonus: '20' },
